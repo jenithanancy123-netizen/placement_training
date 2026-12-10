@@ -16,23 +16,8 @@ int main()
         case 04:totalsum+=30;
         case 03:totalsum+=31;
         case 02:totalsum+=28;
-        case 01:
-        if(totalsum<=30)
-        {
-            if(totalsum=28)
-            {
-                totalsum=28-dd;
-            }
-            else
-            {
-                totalsum=30-dd;
-            }
-        }
-        else
-        {
-            totalsum=31-dd;
-        }
-        totalsum+=31;
+        case 01:totalsum+=31;
+        
     }
     printf("%d",totalsum+dd);
 }
